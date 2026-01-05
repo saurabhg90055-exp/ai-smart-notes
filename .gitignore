@@ -1,0 +1,16 @@
+# Ignore Node.js Dependencies (The heaviest folders)
+node_modules/
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore Environment Variables (Security)
+.env
+
+# Ignore Build outputs
+dist/
+build/
+
+# Ignore Mac System files (if any)
+.DS_Store
